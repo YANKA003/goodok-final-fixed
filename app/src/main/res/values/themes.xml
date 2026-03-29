@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Classic Theme -->
+    <style name="Theme.ZChat.Classic" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/classic_primary</item>
+        <item name="colorPrimaryDark">@color/classic_secondary</item>
+        <item name="colorAccent">@color/purple_200</item>
+        <item name="android:windowBackground">@color/classic_background</item>
+    </style>
+
+    <!-- Modern Theme -->
+    <style name="Theme.ZChat.Modern" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/modern_primary</item>
+        <item name="colorPrimaryDark">@color/modern_secondary</item>
+        <item name="colorAccent">@color/teal_200</item>
+        <item name="android:windowBackground">@color/modern_background</item>
+    </style>
+
+    <!-- Neon Theme -->
+    <style name="Theme.ZChat.Neon" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/neon_primary</item>
+        <item name="colorPrimaryDark">@color/neon_secondary</item>
+        <item name="colorAccent">@color/neon_primary</item>
+        <item name="android:windowBackground">@color/neon_background</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/neon_primary</item>
+    </style>
+
+    <!-- Childish Theme -->
+    <style name="Theme.ZChat.Childish" parent="Theme.MaterialComponents.Light.DarkActionBar">
+        <item name="colorPrimary">@color/childish_primary</item>
+        <item name="colorPrimaryDark">@color/childish_secondary</item>
+        <item name="colorAccent">@color/childish_primary</item>
+        <item name="android:windowBackground">@color/childish_background</item>
+    </style>
+
+    <!-- Default Theme -->
+    <style name="Theme.ZChat" parent="Theme.ZChat.Classic" />
+
+    <!-- Settings Styles -->
+    <style name="SettingsItem">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+    <style name="SettingsIcon">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginEnd">16dp</item>
+    </style>
+
+    <style name="SettingsTextContainer">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="SettingsTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">#1E293B</item>
+    </style>
+
+    <style name="SettingsSubtitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#64748B</item>
+        <item name="android:layout_marginTop">2dp</item>
+    </style>
+
+    <style name="SettingsDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginStart">56dp</item>
+        <item name="android:background">#E2E8F0</item>
+    </style>
+</resources>
